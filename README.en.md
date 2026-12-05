@@ -2,7 +2,7 @@
 
 # 100B VTubers Assistant
 
-An unofficial Tampermonkey userscript for the browser game [100B VTubers](https://laplace.live/100bv). Current version: **1.4.18**.
+An unofficial Tampermonkey userscript for the browser game [100B VTubers](https://laplace.live/100bv). Current version: **1.4.19**.
 
 **[Open the userscript](./100bv-auto-claim.user.js)**
 

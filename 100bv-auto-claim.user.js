@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         100B VTubers 市场自动领包
 // @namespace    https://laplace.live/100bv
-// @version      1.4.18
+// @version      1.4.19
 // @description  自动领包、快速开包、存档、300 倍变速和奖杯辅助。
 // @match        https://laplace.live/100bv*
 // @run-at       document-start
@@ -1461,7 +1461,9 @@
 
       const dialog = [...document.querySelectorAll('dialog[open], [role="dialog"][data-state="open"]')].find(visible);
       if (dialog) {
-        if (shouldOpen() && /等级提升/.test(text(dialog)) && /宝箱奖励/.test(text(dialog))) {
+        if (byText(dialog, 'h1, h2, h3, [role="heading"]', /^稀有度变动$/)) {
+          press(byText(dialog, 'button', /^关闭$/), 'rarity changes', 600);
+        } else if (shouldOpen() && /等级提升/.test(text(dialog)) && /宝箱奖励/.test(text(dialog))) {
           press(byText(dialog, 'button', /^继续游戏$/), 'level up', 600);
         }
         return;
