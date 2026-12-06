@@ -2,7 +2,7 @@
 
 # 100B VTubers 游戏助手
 
-为网页版 [100B VTubers](https://laplace.live/100bv) 编写的非官方 Tampermonkey 脚本。当前版本为 **1.4.19**。
+为网页版 [100B VTubers](https://laplace.live/100bv) 编写的非官方 Tampermonkey 脚本。当前版本为 **1.4.20**。
 
 **[打开脚本文件](./100bv-auto-claim.user.js)**
 
