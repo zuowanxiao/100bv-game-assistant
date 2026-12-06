@@ -2,19 +2,18 @@
 
 # 100B VTubers Assistant
 
-An unofficial Tampermonkey userscript for the browser game [100B VTubers](https://laplace.live/100bv). Current version: **1.4.20**.
+An unofficial Tampermonkey userscript for the browser game [100B VTubers](https://laplace.live/100bv). Current version: **1.4.21**.
 
-**[Open the userscript](./100bv-auto-claim.user.js)**
+**[Install or update the userscript](https://raw.githubusercontent.com/zuowanxiao/100bv-game-assistant/refs/heads/main/100bv-auto-claim.user.js)**
 
 ## Installation
 
 1. Install Tampermonkey in Edge or Chrome. [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/iikmkjmpaadaobahmlepeloendndfphd) · [Chrome Web Store](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)
 2. If Tampermonkey asks for permission, enable **Allow User Scripts** in its extension details. If your browser does not show that switch, see the [official Tampermonkey instructions](https://www.tampermonkey.net/faq.php?q=Q209).
-3. Open the userscript above, click **Raw** on GitHub, and press **Ctrl+A**, then **Ctrl+C** to copy the entire script.
-4. Click the Tampermonkey icon → **Create a new script**. Replace the editor template with the copied code and press **Ctrl+S** to save.
-5. Open or refresh [100B VTubers](https://laplace.live/100bv), then click **游戏助手** (Game Assistant) in the bottom-right corner. The in-game assistant interface is in Simplified Chinese.
+3. Open the link above in the browser with Tampermonkey and click **Install**. If the script is already installed, click **Overwrite**.
+4. Open or refresh [100B VTubers](https://laplace.live/100bv), then click **游戏助手** (Game Assistant) in the bottom-right corner. The in-game assistant interface is in Simplified Chinese.
 
-To update an existing copy, open **100B VTubers 市场自动领包** in the Tampermonkey dashboard, replace its code, save, and refresh the game.
+Starting with v1.4.21, Tampermonkey can check the link above for newer versions on GitHub. If you originally installed by copying the source code, use the link to overwrite your copy once. Your Tampermonkey settings control how often it checks and whether it installs updates automatically.
 
 ## Features
 

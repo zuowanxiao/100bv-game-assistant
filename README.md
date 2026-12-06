@@ -2,19 +2,18 @@
 
 # 100B VTubers 游戏助手
 
-为网页版 [100B VTubers](https://laplace.live/100bv) 编写的非官方 Tampermonkey 脚本。当前版本为 **1.4.20**。
+为网页版 [100B VTubers](https://laplace.live/100bv) 编写的非官方 Tampermonkey 脚本。当前版本为 **1.4.21**。
 
-**[打开脚本文件](./100bv-auto-claim.user.js)**
+**[安装或更新脚本](https://raw.githubusercontent.com/zuowanxiao/100bv-game-assistant/refs/heads/main/100bv-auto-claim.user.js)**
 
 ## 安装
 
 1. 在 Edge 或 Chrome 安装 Tampermonkey。[Edge 扩展商店](https://microsoftedge.microsoft.com/addons/detail/iikmkjmpaadaobahmlepeloendndfphd) · [Chrome 网上应用店](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)
 2. 如果扩展提示需要权限，在扩展详情页打开「允许用户脚本」。浏览器没有这个开关时，见 [Tampermonkey 官方说明](https://www.tampermonkey.net/faq.php?q=Q209)。
-3. 打开上方脚本文件，点 GitHub 的 **Raw** 查看源码，然后按 **Ctrl+A、Ctrl+C** 复制整份代码。
-4. 点击油猴图标 →「添加新脚本」。选中编辑器模板，粘贴代码，再按 **Ctrl+S** 保存。
-5. 打开或刷新 [100B VTubers](https://laplace.live/100bv)，在网页右下角点「游戏助手」。
+3. 用装了油猴的浏览器打开上方链接，在油猴页面点「安装」。已有旧版时点「覆盖更新」（Overwrite）。
+4. 打开或刷新 [100B VTubers](https://laplace.live/100bv)，在网页右下角点「游戏助手」。
 
-已有旧版时，在油猴管理面板打开「100B VTubers 市场自动领包」，用新版代码替换后保存并刷新游戏页面。
+从 v1.4.21 起，油猴可以通过上方链接定期检查 GitHub 上的新版本。之前复制源码安装的用户，可以从上方链接覆盖一次。检查频率和是否自动安装由你的油猴设置决定。
 
 ## 功能
 

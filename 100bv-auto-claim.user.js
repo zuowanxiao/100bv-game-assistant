@@ -1,7 +1,9 @@
 // ==UserScript==
 // @name         100B VTubers 市场自动领包
 // @namespace    https://laplace.live/100bv
-// @version      1.4.20
+// @version      1.4.21
+// @updateURL    https://raw.githubusercontent.com/zuowanxiao/100bv-game-assistant/refs/heads/main/100bv-auto-claim.user.js
+// @downloadURL  https://raw.githubusercontent.com/zuowanxiao/100bv-game-assistant/refs/heads/main/100bv-auto-claim.user.js
 // @description  自动领包、快速开包、存档、300 倍变速和奖杯辅助。
 // @match        https://laplace.live/100bv*
 // @run-at       document-start
