@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         100B VTubers 市场自动领包
 // @namespace    https://laplace.live/100bv
-// @version      1.4.21
+// @version      1.5.0
 // @updateURL    https://raw.githubusercontent.com/zuowanxiao/100bv-game-assistant/refs/heads/main/100bv-auto-claim.user.js
 // @downloadURL  https://raw.githubusercontent.com/zuowanxiao/100bv-game-assistant/refs/heads/main/100bv-auto-claim.user.js
 // @description  自动领包、快速开包、存档、300 倍变速和奖杯辅助。
@@ -1465,6 +1465,14 @@
       if (dialog) {
         if (byText(dialog, 'h1, h2, h3, [role="heading"]', /^稀有度变动$/)) {
           press(byText(dialog, 'button', /^关闭$/), 'rarity changes', 600);
+        } else if (shouldOpen() && byText(dialog, 'h2', /^恭喜获得$/)
+          && byText(dialog, 'header p', /^超大稀有包$/)) {
+          const skip = byText(dialog, 'button', /^跳过$/) ?? dialog.querySelector('button[aria-label="跳过"]');
+          if (visible(skip)) {
+            if (openingPace === 'fast') press(skip, 'skip jumbo rare pack reveal', 300);
+          } else {
+            advanceOpening(byText(dialog, 'footer button', /^收好卡片$/), 'collect jumbo rare pack results');
+          }
         } else if (shouldOpen() && byText(dialog, 'h2', /^恭喜获得$/)
           && byText(dialog, 'footer button', /^(再开十包|开启剩余\s*\d+\s*包)/)) {
           press(byText(dialog, 'footer button', /^收好卡片$/), 'collect bulk pack results', 600);

@@ -2,7 +2,7 @@
 
 # 100B VTubers Assistant
 
-An unofficial Tampermonkey userscript for the browser game [100B VTubers](https://laplace.live/100bv). Current version: **1.4.21**.
+An unofficial Tampermonkey userscript for the browser game [100B VTubers](https://laplace.live/100bv). Current version: **1.5.0**.
 
 **[Install or update the userscript](https://raw.githubusercontent.com/zuowanxiao/100bv-game-assistant/refs/heads/main/100bv-auto-claim.user.js)**
 
@@ -19,6 +19,7 @@ Starting with v1.4.21, Tampermonkey can check the link above for newer versions 
 
 - **Claim and open packs.** With both options enabled, the assistant opens the packs you already have before visiting the market. Level-up chests are claimed together after your inventory runs out.
 - **Fast and slow opening.** Fast mode reduces the wait between card reveals. Slow mode keeps the game's animations and gives you time to read each card.
+- **Jumbo Rare Pack.** Auto-open handles the separate ten-card results screen. Fast mode uses the game's Skip button, while slow mode waits for the reveal to finish before collecting the cards.
 - **Speed control.** The standard speed setting is 300×. With both pack automations active, the assistant collects up to 30 packs or waits roughly eight seconds after the first claim before returning to open them.
 - **Trophy assistance.** Covers late-night, early-morning, and consecutive-day openings, plus favoriting, sharing cards, and redeeming gifts. Progress for card sharing is shown in the bottom-right corner.
 - **Multiple saves.** Create, duplicate, and switch between local saves. Import or export JSON backups.
